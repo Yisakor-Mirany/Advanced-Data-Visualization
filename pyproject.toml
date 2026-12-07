@@ -1,0 +1,18 @@
+[project]
+name = "advanced-data-visualization"
+version = "1.0.0"
+description = "AD450 project: interactive bubble, funnel, and candlestick charts built from real public datasets with pandas and Plotly."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "plotly>=5.22",
+    "notebook>=7.2",
+    "nbformat>=5.10",
+    "ipykernel>=6.29",
+]
+
+[tool.uv]
+package = false
