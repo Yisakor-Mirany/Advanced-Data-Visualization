@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific ---
+# Raw full-size downloads (rebuild with scripts/prepare_data.py; only the documented subsets in data/ are committed)
+data/raw/
+# OS / editor clutter
+.DS_Store
+Thumbs.db
